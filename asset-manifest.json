@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/wild-birds/static/css/main.f758cda6.css",
+    "main.js": "/wild-birds/static/js/main.57de5f91.js",
+    "static/js/453.ae6b0869.chunk.js": "/wild-birds/static/js/453.ae6b0869.chunk.js",
+    "static/media/golos.ttf": "/wild-birds/static/media/golos.08cd3162ce5bc86ce5ed.ttf",
+    "static/media/pixel.ttf": "/wild-birds/static/media/pixel.4bfcf8b92a857ee248e8.ttf",
+    "static/media/pixelify.ttf": "/wild-birds/static/media/pixelify.f4a587beeb9947b64d09.ttf",
+    "index.html": "/wild-birds/index.html",
+    "main.f758cda6.css.map": "/wild-birds/static/css/main.f758cda6.css.map",
+    "main.57de5f91.js.map": "/wild-birds/static/js/main.57de5f91.js.map",
+    "453.ae6b0869.chunk.js.map": "/wild-birds/static/js/453.ae6b0869.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f758cda6.css",
+    "static/js/main.57de5f91.js"
+  ]
+}

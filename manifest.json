@@ -1,0 +1,12 @@
+{
+  "short_name": "Wild Bird",
+  "name": "Wild Bird — The Pixel Reserve",
+  "description": "An illustrated pixel-art bird atlas and bilingual personality quiz",
+  "icons": [
+    { "src": "art/logo.png", "sizes": "128x128", "type": "image/png" }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#171d17",
+  "background_color": "#171d17"
+}
