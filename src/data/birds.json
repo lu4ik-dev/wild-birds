@@ -1,0 +1,794 @@
+[
+  {
+    "id": "kingfisher",
+    "name": {
+      "en": "Common kingfisher",
+      "ru": "Обыкновенный зимородок"
+    },
+    "latin": "Alcedo atthis",
+    "habitat": "wetlands",
+    "description": {
+      "en": "A flash of blue above the river, often seen waiting on a low perch.\n\nIt looks for clear, slow-moving water with small fish and overhanging branches. A steep earthen bank can provide a place to dig a nest tunnel.\n\nFrom a perch it watches the surface, then dives to seize a fish. Between perches it often flies low and straight along the water.",
+      "ru": "Голубая вспышка над рекой. Часто сидит на низкой ветке над водой.\n\nЗимородок держится у прозрачных рек и прудов, где есть мелкая рыба и нависающие над водой ветки. В крутом земляном берегу он может вырыть гнездовую нору.\n\nПтица высматривает добычу с присады, а затем ныряет за рыбой. Между присадами часто летит по прямой почти над самой водой."
+    },
+    "traits": {
+      "energy": 82,
+      "social": 27,
+      "curiosity": 64,
+      "boldness": 78,
+      "focus": 87,
+      "routine": 32
+    },
+    "image": "art/birds/kingfisher.webp"
+  },
+  {
+    "id": "robin",
+    "name": {
+      "en": "European robin",
+      "ru": "Зарянка"
+    },
+    "latin": "Erithacus rubecula",
+    "habitat": "garden",
+    "description": {
+      "en": "A small songbird with an orange breast and a clear, varied song.\n\nRobins are at home in woodland undergrowth, hedges and gardens. They often forage on the ground, where they pick up worms and small invertebrates.\n\nA robin may watch from a low perch before dropping to the ground to feed. Its song can be heard outside the breeding season as well as in spring.",
+      "ru": "Маленькая певчая птица с оранжевой грудкой и переливчатой песней.\n\nЗарянка держится в лесном подлеске, у живых изгородей и в садах. Часто кормится на земле, подбирая червей и других мелких беспозвоночных.\n\nПтица может осматривать землю с низкой ветки, а затем спускаться за добычей. Её пение можно услышать и весной, и за пределами сезона размножения."
+    },
+    "traits": {
+      "energy": 63,
+      "social": 48,
+      "curiosity": 59,
+      "boldness": 46,
+      "focus": 74,
+      "routine": 89
+    },
+    "image": "art/birds/robin.webp"
+  },
+  {
+    "id": "great-tit",
+    "name": {
+      "en": "Great tit",
+      "ru": "Большая синица"
+    },
+    "latin": "Parus major",
+    "habitat": "garden",
+    "description": {
+      "en": "Look for a black stripe down the bright yellow belly.\n\nIt lives in woods, parks and gardens. White cheeks and a glossy black head help distinguish it from smaller tits at a busy feeder.\n\nIn spring it searches leaves and branches for caterpillars. It nests in tree cavities and readily uses suitable nest boxes.",
+      "ru": "Её легко узнать по чёрной полосе на ярко-жёлтом брюшке.\n\nБольшая синица живёт в лесах, парках и садах. У кормушки её выдают белые щёки и блестящая чёрная голова.\n\nВесной она ищет гусениц на листьях и ветвях. Гнездится в дуплах и охотно заселяет подходящие синичники."
+    },
+    "traits": {
+      "energy": 78,
+      "social": 74,
+      "curiosity": 50,
+      "boldness": 59,
+      "focus": 52,
+      "routine": 48
+    },
+    "image": "art/birds/great-tit.webp"
+  },
+  {
+    "id": "blue-tit",
+    "name": {
+      "en": "Eurasian blue tit",
+      "ru": "Лазоревка"
+    },
+    "latin": "Cyanistes caeruleus",
+    "habitat": "garden",
+    "description": {
+      "en": "A blue cap and yellow belly stand out as it moves through thin branches.\n\nLook for it in leafy woodland, parks or gardens with mature trees. Its black eye stripe runs across a pale face below the blue crown.\n\nThe bird clings to slender twigs and may hang upside down while searching for insects. In the colder months it visits feeders and often travels with other small birds.",
+      "ru": "Голубая шапочка и жёлтое брюшко заметны среди тонких веток.\n\nЛазоревку можно встретить в лиственном лесу, парке или саду со взрослыми деревьями. Под голубой шапочкой через светлую щёку тянется тёмная полоска.\n\nВ поисках насекомых птица цепляется за тонкие веточки и может повиснуть вниз головой. Зимой посещает кормушки и часто держится вместе с другими мелкими птицами."
+    },
+    "traits": {
+      "energy": 88,
+      "social": 71,
+      "curiosity": 77,
+      "boldness": 43,
+      "focus": 35,
+      "routine": 62
+    },
+    "image": "art/birds/blue-tit.webp"
+  },
+  {
+    "id": "bullfinch",
+    "name": {
+      "en": "Eurasian bullfinch",
+      "ru": "Обыкновенный снегирь"
+    },
+    "latin": "Pyrrhula pyrrhula",
+    "habitat": "forest",
+    "description": {
+      "en": "The male's rosy breast contrasts with a black cap. The female wears softer colours.\n\nBullfinches favour places with thick shrubs, woodland edges and overgrown hedges. A stocky body and short, thick bill give both sexes a similar outline.\n\nThey bite off buds and pick seeds from shrubs and herbs. A quiet whistle may be the first sign of a pair feeding inside dense cover.",
+      "ru": "Розово-красная грудь самца выделяется на фоне чёрной шапочки. Самка окрашена скромнее.\n\nСнегири выбирают опушки, заросшие изгороди и участки с густым кустарником. У обоих полов плотное телосложение и короткий толстый клюв.\n\nПтицы скусывают почки и собирают семена кустарников и трав. О присутствии пары в густых ветвях может выдать негромкий свист."
+    },
+    "traits": {
+      "energy": 32,
+      "social": 57,
+      "curiosity": 38,
+      "boldness": 33,
+      "focus": 78,
+      "routine": 81
+    },
+    "image": "art/birds/bullfinch.webp"
+  },
+  {
+    "id": "chaffinch",
+    "name": {
+      "en": "Common chaffinch",
+      "ru": "Зяблик"
+    },
+    "latin": "Fringilla coelebs",
+    "habitat": "forest",
+    "description": {
+      "en": "White wing bars show clearly when a chaffinch hops or takes flight.\n\nChaffinches use forests, shelterbelts and wooded gardens. In spring the male's blue-grey crown and warm pink breast make a striking combination.\n\nThe male often delivers a short, tumbling song from a branch. Outside the breeding season, chaffinches can form flocks that pick up seeds in open ground.",
+      "ru": "Белые полоски на крыльях зяблика видны при прыжках и в полёте.\n\nЗябликов можно встретить в лесах, лесополосах и садах с деревьями. Весной у самца хорошо заметны серо-голубое темя и розоватая грудь.\n\nС ветки самец исполняет короткую звучную песню с росчерком в конце. За пределами сезона гнездования зяблики могут собираться в стаи и подбирать семена на открытых участках."
+    },
+    "traits": {
+      "energy": 61,
+      "social": 68,
+      "curiosity": 44,
+      "boldness": 55,
+      "focus": 61,
+      "routine": 72
+    },
+    "image": "art/birds/chaffinch.webp"
+  },
+  {
+    "id": "sparrow",
+    "name": {
+      "en": "House sparrow",
+      "ru": "Домовый воробей"
+    },
+    "latin": "Passer domesticus",
+    "habitat": "garden",
+    "description": {
+      "en": "Often in lively groups around buildings and hedges.\n\nHouse sparrows thrive around courtyards, farm buildings and city streets where there are ledges or cavities for nesting. Males usually show a dark throat patch, while females are more uniformly brown.\n\nThe flock spends much of its time picking up seeds and other food. In dusty patches, birds may gather to bathe, flicking dry soil into their feathers.",
+      "ru": "Оживлённые стайки часто держатся у домов и живых изгородей.\n\nДомовые воробьи держатся во дворах, на фермах и городских улицах, где есть щели и выступы для гнёзд. У самца обычно заметно тёмное пятно на горле, а самка окрашена ровнее.\n\nСтайки подбирают семена и другой корм. В сухих местах воробьи порой устраивают пылевые ванны и забрасывают землю в перья."
+    },
+    "traits": {
+      "energy": 68,
+      "social": 95,
+      "curiosity": 34,
+      "boldness": 41,
+      "focus": 38,
+      "routine": 77
+    },
+    "image": "art/birds/sparrow.webp"
+  },
+  {
+    "id": "magpie",
+    "name": {
+      "en": "Eurasian magpie",
+      "ru": "Обыкновенная сорока"
+    },
+    "latin": "Pica pica",
+    "habitat": "garden",
+    "description": {
+      "en": "A long tail and contrasting black and white plumage make it unmistakable.\n\nIt lives in open countryside with scattered trees and is also common in some towns. In good light the dark feathers on the tail and wings can show green and blue tones.\n\nMagpies walk and hop across the ground to look for insects and other food. They build bulky twig nests in trees or tall shrubs.",
+      "ru": "Длинный хвост и контрастное чёрно-белое оперение легко узнать.\n\nСорока населяет открытые места с отдельными деревьями и часто встречается в населённых пунктах. При хорошем освещении тёмные перья хвоста и крыльев отливают зелёным и синим.\n\nВ поисках насекомых и другого корма сорока ходит и прыгает по земле. Объёмное гнездо из веток она строит на дереве или высоком кусте."
+    },
+    "traits": {
+      "energy": 87,
+      "social": 77,
+      "curiosity": 92,
+      "boldness": 76,
+      "focus": 45,
+      "routine": 38
+    },
+    "image": "art/birds/magpie.webp"
+  },
+  {
+    "id": "raven",
+    "name": {
+      "en": "Common raven",
+      "ru": "Обыкновенный ворон"
+    },
+    "latin": "Corvus corax",
+    "habitat": "mountains",
+    "description": {
+      "en": "A large black corvid with a heavy bill and a deep, rough call.\n\nRavens range across mountains, coasts and wild wooded country. A wedge-shaped tail and long wings help separate a flying raven from smaller crows.\n\nA raven may spend long stretches soaring and can roll or tumble in the air. It feeds opportunistically on carrion, invertebrates and other food it finds.",
+      "ru": "Крупная чёрная птица с массивным клювом и низким хрипловатым голосом.\n\nВороны встречаются в горах, на побережьях и в лесных районах. В полёте ворона отличают клиновидный хвост и длинные крылья.\n\nВорон способен подолгу парить и выполнять перевороты в воздухе. В его рацион входят падаль, беспозвоночные и другая доступная пища."
+    },
+    "traits": {
+      "energy": 70,
+      "social": 34,
+      "curiosity": 96,
+      "boldness": 81,
+      "focus": 75,
+      "routine": 29
+    },
+    "image": "art/birds/raven.webp"
+  },
+  {
+    "id": "jay",
+    "name": {
+      "en": "Eurasian jay",
+      "ru": "Обыкновенная сойка"
+    },
+    "latin": "Garrulus glandarius",
+    "habitat": "forest",
+    "description": {
+      "en": "A blue patch on the wing flashes as the jay moves through the woods.\n\nWoodland with oaks is a good place to look for a jay. A short glimpse may reveal the pale rump and dark tail as well as the blue wing patch.\n\nIn autumn jays collect acorns and bury some of them for later. Acorns that remain in these caches can germinate away from the parent tree.",
+      "ru": "В полёте среди деревьев на крыле вспыхивает голубое пятно.\n\nСойку часто встречают в лесах с дубами. У улетающей птицы, кроме голубого пятна на крыле, можно заметить светлое надхвостье и тёмный хвост.\n\nОсенью сойки собирают жёлуди и прячут часть запасов в землю. Жёлуди, которые птицы не заберут, могут прорасти вдали от материнского дерева."
+    },
+    "traits": {
+      "energy": 68,
+      "social": 47,
+      "curiosity": 85,
+      "boldness": 47,
+      "focus": 83,
+      "routine": 56
+    },
+    "image": "art/birds/jay.webp"
+  },
+  {
+    "id": "hoopoe",
+    "name": {
+      "en": "Eurasian hoopoe",
+      "ru": "Удод"
+    },
+    "latin": "Upupa epops",
+    "habitat": "grassland",
+    "description": {
+      "en": "A fan-shaped crest and banded wings make the hoopoe easy to spot.\n\nIt favours warm, open landscapes with bare ground, scattered trees and short vegetation. The long, slightly downcurved bill is easy to see when it walks out into the open.\n\nHoopoes probe the soil for insects and larvae, pausing to raise the crest when alert. A tree hollow or a cavity in a wall can serve as a nest site.",
+      "ru": "Удода выдают веерообразный хохолок и полосатые крылья.\n\nУдод выбирает тёплые открытые места с редкими деревьями, низкой травой и участками голой земли. На земле хорошо виден его длинный, немного загнутый вниз клюв.\n\nУдод разыскивает насекомых и личинок в почве, а при тревоге может поднять хохолок. Для гнезда подходит дупло дерева или ниша в стене."
+    },
+    "traits": {
+      "energy": 59,
+      "social": 40,
+      "curiosity": 78,
+      "boldness": 79,
+      "focus": 63,
+      "routine": 38
+    },
+    "image": "art/birds/hoopoe.webp"
+  },
+  {
+    "id": "woodpecker",
+    "name": {
+      "en": "Great spotted woodpecker",
+      "ru": "Большой пёстрый дятел"
+    },
+    "latin": "Dendrocopos major",
+    "habitat": "forest",
+    "description": {
+      "en": "Its drumming carries through the forest before the bird comes into view.\n\nGreat spotted woodpeckers occur in mature woods and parks. Their bold white shoulder patches and red under the tail remain useful clues even when the head is hidden against a trunk.\n\nThey probe bark for insects and also feed on seeds and nuts. A nesting pair excavates a cavity in a trunk or large branch.",
+      "ru": "Барабанная дробь разносится по лесу раньше, чем удаётся увидеть птицу.\n\nБольшие пёстрые дятлы обитают в лесах и парках со старыми деревьями. Белые пятна на плечах и красное подхвостье помогают узнать птицу, даже когда голову скрывает ствол.\n\nДятел ищет под корой насекомых, а также ест семена и орехи. Для гнезда пара выдалбливает дупло в стволе или толстой ветви."
+    },
+    "traits": {
+      "energy": 74,
+      "social": 24,
+      "curiosity": 66,
+      "boldness": 50,
+      "focus": 85,
+      "routine": 87
+    },
+    "image": "art/birds/woodpecker.webp"
+  },
+  {
+    "id": "nuthatch",
+    "name": {
+      "en": "Eurasian nuthatch",
+      "ru": "Обыкновенный поползень"
+    },
+    "latin": "Sitta europaea",
+    "habitat": "forest",
+    "description": {
+      "en": "It travels along tree trunks and can climb down headfirst.\n\nIt favours broadleaf or mixed woods with mature trees. Look for a slate-blue back, a warm-toned underside and a dark stripe through the eye.\n\nThe bird wedges hard seeds or nuts into cracks in bark to open them. It may also use mud to narrow the entrance to a nesting cavity.",
+      "ru": "Бегает по стволам деревьев и умеет спускаться головой вниз.\n\nПоползень предпочитает лиственные и смешанные леса со взрослыми деревьями. Его можно узнать по серо-голубой спине, тёплому оттенку низа и тёмной полосе через глаз.\n\nПтица зажимает твёрдые семена или орехи в трещинах коры, чтобы расколоть их. Отверстие подходящего дупла она может сузить, обмазав края глиной."
+    },
+    "traits": {
+      "energy": 76,
+      "social": 40,
+      "curiosity": 79,
+      "boldness": 67,
+      "focus": 61,
+      "routine": 75
+    },
+    "image": "art/birds/nuthatch.webp"
+  },
+  {
+    "id": "blackbird",
+    "name": {
+      "en": "Common blackbird",
+      "ru": "Чёрный дрозд"
+    },
+    "latin": "Turdus merula",
+    "habitat": "garden",
+    "description": {
+      "en": "The adult male has black plumage and a yellow-orange bill.\n\nWoodland margins, thickets and gardens offer cover close to open feeding ground. Females are brown, often with a subtly mottled breast.\n\nBlackbirds hop across lawns and turn over leaves in search of earthworms and insects. They also take berries, and a male often sings from a high perch at dawn or dusk.",
+      "ru": "У взрослого самца чёрное оперение и жёлто-оранжевый клюв.\n\nНа опушках, в зарослях и садах чёрный дрозд находит укрытие рядом с открытыми кормовыми участками. Самки бурые, часто со слабо заметными пестринами на груди.\n\nДрозды скачут по лужайкам и переворачивают листья в поисках червей и насекомых. Они едят и ягоды, а на рассвете или в сумерках самца часто слышно с высокой присады."
+    },
+    "traits": {
+      "energy": 44,
+      "social": 35,
+      "curiosity": 40,
+      "boldness": 40,
+      "focus": 77,
+      "routine": 56
+    },
+    "image": "art/birds/blackbird.webp"
+  },
+  {
+    "id": "thrush",
+    "name": {
+      "en": "Song thrush",
+      "ru": "Певчий дрозд"
+    },
+    "latin": "Turdus philomelos",
+    "habitat": "forest",
+    "description": {
+      "en": "Dark spots mark the pale breast of this woodland singer.\n\nThe song thrush feeds in woods, parks and gardens with patches of bare ground or short grass. Its rich song often repeats the same phrase several times before moving on.\n\nSnails are part of its diet. A thrush can break a shell against a favourite stone, leaving fragments around the spot.",
+      "ru": "На светлой груди лесного певца заметны тёмные пестрины.\n\nПевчий дрозд кормится в лесах, парках и садах, где есть открытая земля или короткая трава. В песне он часто несколько раз повторяет одну фразу, прежде чем перейти к следующей.\n\nВ его рацион входят улитки. Дрозд может разбивать раковины о камень, вокруг которого постепенно скапливаются осколки."
+    },
+    "traits": {
+      "energy": 52,
+      "social": 45,
+      "curiosity": 54,
+      "boldness": 33,
+      "focus": 65,
+      "routine": 84
+    },
+    "image": "art/birds/thrush.webp"
+  },
+  {
+    "id": "wren",
+    "name": {
+      "en": "Eurasian wren",
+      "ru": "Крапивник"
+    },
+    "latin": "Troglodytes troglodytes",
+    "habitat": "forest",
+    "description": {
+      "en": "A tiny brown bird with an upright tail and a surprisingly strong voice.\n\nWrens are often found close to the ground among brambles, tangled roots and shrubs. A fine bill and light eyebrow stand out when one pauses in the open.\n\nThey dart between sheltered spots to pick up small insects and spiders. A singing male may climb onto a conspicuous twig that reveals how small the bird really is.",
+      "ru": "Крошечная бурая птица с задранным хвостом и неожиданно громким голосом.\n\nКрапивник держится низко над землёй среди густых кустов, корней и зарослей ежевики. Когда он показывается на открытом месте, видны тонкий клюв и светлая бровь.\n\nПтица перебегает между укрытиями и подбирает мелких насекомых и пауков. Поющий самец может выскочить на открытую веточку, где особенно заметны его крошечные размеры."
+    },
+    "traits": {
+      "energy": 73,
+      "social": 28,
+      "curiosity": 47,
+      "boldness": 31,
+      "focus": 86,
+      "routine": 67
+    },
+    "image": "art/birds/wren.webp"
+  },
+  {
+    "id": "goldfinch",
+    "name": {
+      "en": "European goldfinch",
+      "ru": "Черноголовый щегол"
+    },
+    "latin": "Carduelis carduelis",
+    "habitat": "grassland",
+    "description": {
+      "en": "Look for a red face and a yellow flash on each wing.\n\nIt is a regular visitor to rough meadows, orchards and garden edges with seed-bearing plants. Young birds may lack the red mask while still showing the wing pattern.\n\nGoldfinches balance on seed heads to extract the seeds with the bill. Outside the breeding season they often move in groups, calling to one another in flight.",
+      "ru": "Обратите внимание на красную маску и жёлтые полосы на крыльях.\n\nЩегла встречают на заросших лугах, по краям садов и в местах с высоким разнотравьем. У молодых птиц красной маски ещё может не быть, но рисунок крыла уже заметен.\n\nПтицы цепляются за соцветия и вытаскивают семена тонким клювом. Вне сезона размножения они часто держатся стайками и перекликаются в полёте."
+    },
+    "traits": {
+      "energy": 68,
+      "social": 80,
+      "curiosity": 54,
+      "boldness": 66,
+      "focus": 46,
+      "routine": 61
+    },
+    "image": "art/birds/goldfinch.webp"
+  },
+  {
+    "id": "goldcrest",
+    "name": {
+      "en": "Goldcrest",
+      "ru": "Желтоголовый королёк"
+    },
+    "latin": "Regulus regulus",
+    "habitat": "forest",
+    "description": {
+      "en": "A tiny bird topped with a bright crown stripe, often among conifers.\n\nGoldcrests often forage among spruce and other conifers, where their olive plumage blends with the needles. The dark edges around the crown stripe make it easier to see.\n\nThey move quickly among the branch tips, picking off tiny insects and spiders. Listen for thin, high notes from parts of the canopy where it is hard to spot the bird.",
+      "ru": "Крошечная птица с яркой полоской на темени, часто встречается среди хвойных деревьев.\n\nКорольки часто кормятся на елях и других хвойных деревьях, где оливковая окраска сливается с хвоей. Яркую полоску на темени подчёркивают тёмные края.\n\nВ поисках мелких насекомых и пауков птицы быстро снуют по концам веток. Когда королька скрывает крона, его присутствие выдают тонкие высокие позывки."
+    },
+    "traits": {
+      "energy": 90,
+      "social": 53,
+      "curiosity": 60,
+      "boldness": 27,
+      "focus": 68,
+      "routine": 71
+    },
+    "image": "art/birds/goldcrest.webp"
+  },
+  {
+    "id": "barn-owl",
+    "name": {
+      "en": "Barn owl",
+      "ru": "Обыкновенная сипуха"
+    },
+    "latin": "Tyto alba",
+    "habitat": "grassland",
+    "description": {
+      "en": "Its pale heart-shaped face stands out in the dark.\n\nBarn owls hunt in open farmland and rough grassland, often at dusk. They use sheltered cavities in trees or buildings for roosting and nesting.\n\nA barn owl quarters low over the ground, listening for small mammals hidden by vegetation. Its pale underside stands out when the bird turns in dim light.",
+      "ru": "В темноте выделяется светлый лицевой диск в форме сердца.\n\nСипухи охотятся на открытых полях и лугах, часто с наступлением сумерек. Для отдыха и гнездования они используют дупла и укрытия в постройках.\n\nСипуха летит низко над землёй и по звуку находит мелких зверьков в траве. Когда птица разворачивается, в сумерках хорошо заметно её светлое оперение снизу."
+    },
+    "traits": {
+      "energy": 42,
+      "social": 20,
+      "curiosity": 49,
+      "boldness": 60,
+      "focus": 91,
+      "routine": 46
+    },
+    "image": "art/birds/barn-owl.webp"
+  },
+  {
+    "id": "snowy-owl",
+    "name": {
+      "en": "Snowy owl",
+      "ru": "Белая сова"
+    },
+    "latin": "Bubo scandiacus",
+    "habitat": "grassland",
+    "description": {
+      "en": "White plumage with variable dark markings blends into open northern country.\n\nSnowy owls breed on Arctic tundra and sometimes move farther south in winter. Adult males are usually paler than females, which often have more dark barring.\n\nThey hunt from low rises or other viewpoints in exposed country. Lemmings are important prey on the breeding grounds, and these owls can hunt in broad daylight.",
+      "ru": "Белое оперение с тёмными пестринами помогает сливаться с открытым северным ландшафтом.\n\nБелые совы гнездятся в арктической тундре, а зимой иногда перемещаются южнее. Взрослые самцы обычно светлее самок, у которых чаще заметны тёмные полосы.\n\nСова высматривает добычу с небольших возвышений на открытой местности. На гнездовьях важную часть её рациона составляют лемминги, и она может охотиться среди бела дня."
+    },
+    "traits": {
+      "energy": 32,
+      "social": 13,
+      "curiosity": 39,
+      "boldness": 71,
+      "focus": 92,
+      "routine": 40
+    },
+    "image": "art/birds/snowy-owl.webp"
+  },
+  {
+    "id": "eagle-owl",
+    "name": {
+      "en": "Eurasian eagle-owl",
+      "ru": "Обыкновенный филин"
+    },
+    "latin": "Bubo bubo",
+    "habitat": "mountains",
+    "description": {
+      "en": "A hefty owl with tall ear tufts and vivid orange eyes.\n\nIt is often associated with rocky hills, ravines and broken country with shelter. A ledge or sheltered recess among rocks can provide a nest site.\n\nAround dusk it starts looking for prey, which can include rabbits, rodents and birds. A deep call can carry across a valley while the owl itself is still hidden.",
+      "ru": "Крупная сова с высокими перьевыми «ушками» и ярко-оранжевыми глазами.\n\nФилин часто держится среди скальных холмов, оврагов и участков с укрытиями. Для гнезда может выбрать уступ или углубление в скалах.\n\nВ сумерках филин выходит на охоту за зайцеобразными, грызунами и птицами. Его низкий голос разносится над долиной, даже когда самого филина не видно."
+    },
+    "traits": {
+      "energy": 38,
+      "social": 14,
+      "curiosity": 41,
+      "boldness": 69,
+      "focus": 97,
+      "routine": 74
+    },
+    "image": "art/birds/eagle-owl.webp"
+  },
+  {
+    "id": "peregrine",
+    "name": {
+      "en": "Peregrine falcon",
+      "ru": "Сапсан"
+    },
+    "latin": "Falco peregrinus",
+    "habitat": "mountains",
+    "description": {
+      "en": "Pointed wings and a dark moustache mark this fast falcon.\n\nPeregrines use sea cliffs and mountain ledges, and some also nest on tall buildings. A high perch gives them a clear view of birds in flight.\n\nA peregrine can pursue a bird in level flight or dive from above with wings pulled in. The barred underside and pointed silhouette are useful clues when it passes overhead.",
+      "ru": "Остроугольные крылья и тёмные «усы» отличают этого стремительного сокола.\n\nСапсаны гнездятся на морских обрывах и горных уступах, а иногда и на высотных зданиях. С высокой присады соколу хорошо видны пролетающие птицы.\n\nСапсан может преследовать добычу в горизонтальном полёте или пикировать сверху, прижимая крылья. У пролетающей птицы заметны полосатый низ и заострённые крылья."
+    },
+    "traits": {
+      "energy": 97,
+      "social": 19,
+      "curiosity": 63,
+      "boldness": 95,
+      "focus": 81,
+      "routine": 26
+    },
+    "image": "art/birds/peregrine.webp"
+  },
+  {
+    "id": "golden-eagle",
+    "name": {
+      "en": "Golden eagle",
+      "ru": "Беркут"
+    },
+    "latin": "Aquila chrysaetos",
+    "habitat": "mountains",
+    "description": {
+      "en": "Broad wings carry it over open country. The nape has a golden wash.\n\nGolden eagles often breed in mountainous areas and hunt over open slopes and moorland. They can build substantial nests of sticks on cliffs or in trees.\n\nOn a windy day they can follow ridges on rising air with few wingbeats. They chiefly hunt mammals and birds, and will also take carrion.",
+      "ru": "Широкие крылья несут его над открытыми пространствами, на затылке заметен золотистый оттенок.\n\nБеркуты часто гнездятся в горах и охотятся над открытыми склонами и пустошами. Массивное гнездо из ветвей они строят на скале или дереве.\n\nВ ветреную погоду беркут может долго парить вдоль хребта, пользуясь восходящим потоком. Он охотится на млекопитающих и птиц, а при случае кормится падалью."
+    },
+    "traits": {
+      "energy": 71,
+      "social": 17,
+      "curiosity": 48,
+      "boldness": 98,
+      "focus": 87,
+      "routine": 51
+    },
+    "image": "art/birds/golden-eagle.webp"
+  },
+  {
+    "id": "red-kite",
+    "name": {
+      "en": "Red kite",
+      "ru": "Красный коршун"
+    },
+    "latin": "Milvus milvus",
+    "habitat": "grassland",
+    "description": {
+      "en": "The deeply forked tail is a good clue when it circles overhead.\n\nIt often flies over farmland and fields with nearby woodland for roosting and nesting. Viewed from below, pale areas on the wings contrast with the darker flight feathers.\n\nRed kites scan the ground while gliding and turn the tail to steer. They regularly feed on carrion and also take small live prey.",
+      "ru": "Глубокая выемка на хвосте хорошо видна, когда коршун кружит над головой.\n\nКрасный коршун часто летает над полями рядом с лесом, где можно устроиться на отдых или гнездование. Снизу на крыльях светлые участки контрастируют с тёмными маховыми перьями.\n\nПарящий коршун высматривает корм на земле и подруливает хвостом. Он регулярно питается падалью, но может поймать и мелкую живую добычу."
+    },
+    "traits": {
+      "energy": 64,
+      "social": 42,
+      "curiosity": 66,
+      "boldness": 91,
+      "focus": 62,
+      "routine": 47
+    },
+    "image": "art/birds/red-kite.webp"
+  },
+  {
+    "id": "grey-heron",
+    "name": {
+      "en": "Grey heron",
+      "ru": "Серая цапля"
+    },
+    "latin": "Ardea cinerea",
+    "habitat": "wetlands",
+    "description": {
+      "en": "A long-legged hunter that may stand still at the water's edge.\n\nShallow rivers, pond margins and tidal flats provide feeding grounds. In flight the heron folds its neck back and trails its long legs behind it.\n\nA heron can wait motionless or take slow steps before striking at fish and other small animals. For nesting, several pairs may gather in a colony high in trees.",
+      "ru": "Длинноногий охотник может долго стоять неподвижно у кромки воды.\n\nСерая цапля кормится на речных отмелях, у прудов и на приливных мелководьях. В полёте она втягивает шею и вытягивает ноги назад.\n\nЦапля подстерегает рыбу и другую мелкую добычу неподвижно или подкрадывается медленными шагами. На гнездовье несколько пар могут образовать колонию высоко на деревьях."
+    },
+    "traits": {
+      "energy": 21,
+      "social": 16,
+      "curiosity": 45,
+      "boldness": 34,
+      "focus": 98,
+      "routine": 79
+    },
+    "image": "art/birds/grey-heron.webp"
+  },
+  {
+    "id": "great-egret",
+    "name": {
+      "en": "Great egret",
+      "ru": "Большая белая цапля"
+    },
+    "latin": "Ardea alba",
+    "habitat": "wetlands",
+    "description": {
+      "en": "This tall white heron watches for prey in shallow water.\n\nIt occurs along freshwater lakes and rivers as well as in coastal marshes. A slender S-shaped neck and large size help separate it from smaller white egrets.\n\nThe egret either stands still or wades slowly before lunging at fish and other small prey. When taking flight it tucks in its neck and extends its legs behind.",
+      "ru": "Высокая белая цапля высматривает добычу на мелководье.\n\nБольшая белая цапля встречается у пресных озёр и рек, а также на прибрежных болотах. От мелких белых цапель её отличают крупные размеры и длинная S-образная шея.\n\nЗаметив рыбу или другую мелкую добычу, цапля замирает либо медленно приближается, а затем делает быстрый выпад. При взлёте она втягивает шею и вытягивает ноги."
+    },
+    "traits": {
+      "energy": 29,
+      "social": 28,
+      "curiosity": 43,
+      "boldness": 46,
+      "focus": 94,
+      "routine": 58
+    },
+    "image": "art/birds/great-egret.webp"
+  },
+  {
+    "id": "white-stork",
+    "name": {
+      "en": "White stork",
+      "ru": "Белый аист"
+    },
+    "latin": "Ciconia ciconia",
+    "habitat": "wetlands",
+    "description": {
+      "en": "In flight, its black wings contrast with the white body and trailing red legs.\n\nWhite storks forage in wet meadows, floodplains and farmland. Their large stick nests may be set on rooftops, poles or purpose-built platforms.\n\nThey search on foot for insects, amphibians and other small prey. At the nest, the loud clattering of the bill is part of their greeting display.",
+      "ru": "В полёте чёрные маховые перья контрастируют с белым телом и вытянутыми красными ногами.\n\nБелые аисты кормятся на влажных лугах, в поймах и на полях. Большие гнёзда из веток они могут устраивать на крышах, столбах или специальных платформах.\n\nАист ходит по земле в поисках насекомых, земноводных и другой мелкой добычи. У гнезда птицы приветствуют друг друга громким щёлканьем клюва."
+    },
+    "traits": {
+      "energy": 53,
+      "social": 62,
+      "curiosity": 50,
+      "boldness": 83,
+      "focus": 69,
+      "routine": 78
+    },
+    "image": "art/birds/white-stork.webp"
+  },
+  {
+    "id": "flamingo",
+    "name": {
+      "en": "Greater flamingo",
+      "ru": "Розовый фламинго"
+    },
+    "latin": "Phoenicopterus roseus",
+    "habitat": "wetlands",
+    "description": {
+      "en": "Long pink legs and a bent bill stand out in a flock of wading birds.\n\nShallow salt lakes and coastal lagoons can support large flocks. Young flamingos are greyer than adults, and black flight feathers become obvious when a flock takes off.\n\nThe flamingo feeds with its head turned upside down, filtering small food particles from water and mud through its bill. Where conditions are suitable, flocks breed together on low mounds of mud.",
+      "ru": "В стае кормящихся птиц заметны длинные розовые ноги и изогнутый клюв.\n\nКрупные стаи розовых фламинго собираются на мелководных солёных озёрах и в прибрежных лагунах. Молодые птицы серее взрослых, а при взлёте стаи хорошо видны чёрные маховые перья.\n\nФламинго опрокидывает голову и процеживает клювом воду и ил, задерживая частицы пищи. В подходящих местах птицы гнездятся колониями на невысоких холмиках из ила."
+    },
+    "traits": {
+      "energy": 39,
+      "social": 97,
+      "curiosity": 37,
+      "boldness": 69,
+      "focus": 55,
+      "routine": 59
+    },
+    "image": "art/birds/flamingo.webp"
+  },
+  {
+    "id": "mallard",
+    "name": {
+      "en": "Mallard",
+      "ru": "Кряква"
+    },
+    "latin": "Anas platyrhynchos",
+    "habitat": "wetlands",
+    "description": {
+      "en": "The male's green head is a familiar sight on ponds.\n\nIt can be found on city ponds, river backwaters and lakes with sheltered edges. Females are mottled brown, and males can temporarily take on similarly subdued plumage when moulting.\n\nMallards often feed by tipping forward so the head goes underwater and the tail points up. This lets them reach plants and small invertebrates without diving fully.",
+      "ru": "Зелёная голова селезня хорошо знакома тем, кто гуляет у прудов.\n\nКряква встречается на городских прудах, в речных заводях и на озёрах с укрытиями у берега. Самки бурые и пёстрые, а у селезней во время линьки окраска тоже становится скромнее.\n\nПри кормлении кряква погружает голову, подняв хвост над водой. Так она достаёт водные растения и мелких беспозвоночных, не ныряя целиком."
+    },
+    "traits": {
+      "energy": 57,
+      "social": 88,
+      "curiosity": 41,
+      "boldness": 35,
+      "focus": 51,
+      "routine": 71
+    },
+    "image": "art/birds/mallard.webp"
+  },
+  {
+    "id": "mute-swan",
+    "name": {
+      "en": "Mute swan",
+      "ru": "Лебедь-шипун"
+    },
+    "latin": "Cygnus olor",
+    "habitat": "wetlands",
+    "description": {
+      "en": "Look for a curved neck and an orange bill with a black knob at the base.\n\nMute swans favour lakes, slow rivers and sheltered coastal waters. Juveniles usually wear grey-brown plumage before becoming white.\n\nThey stretch their necks down to graze on submerged plants. When a swan flies past, the rhythmic sound of the wings can be more conspicuous than its voice.",
+      "ru": "Его отличают изогнутая шея и оранжевый клюв с чёрным наростом у основания.\n\nЛебеди-шипуны держатся на озёрах, тихих реках и защищённых прибрежных водоёмах. У молодых птиц оперение обычно серо-бурое и белеет с возрастом.\n\nДлинная шея позволяет лебедю дотягиваться до подводных растений. У летящей птицы ритмичный шум крыльев порой заметнее её голоса."
+    },
+    "traits": {
+      "energy": 24,
+      "social": 53,
+      "curiosity": 27,
+      "boldness": 40,
+      "focus": 73,
+      "routine": 93
+    },
+    "image": "art/birds/mute-swan.webp"
+  },
+  {
+    "id": "puffin",
+    "name": {
+      "en": "Atlantic puffin",
+      "ru": "Атлантический тупик"
+    },
+    "latin": "Fratercula arctica",
+    "habitat": "coast",
+    "description": {
+      "en": "A chunky seabird with a colourful bill in breeding plumage.\n\nAtlantic puffins spend much of the year offshore in the North Atlantic. They return to rocky coasts and islands to raise a chick, often in a burrow.\n\nAt sea a puffin uses its wings to propel itself underwater in pursuit of small fish. A returning parent may carry several fish crosswise in its bill.",
+      "ru": "Коренастая морская птица с разноцветным клювом в брачный период.\n\nБольшую часть года тупики проводят вдали от берегов в Северной Атлантике. Они возвращаются на скалистые берега и острова, чтобы вырастить птенца, часто в норе.\n\nПод водой тупик гребёт крыльями, догоняя мелкую рыбу. По дороге к птенцу взрослый тупик может нести в клюве сразу несколько рыбок поперёк."
+    },
+    "traits": {
+      "energy": 52,
+      "social": 86,
+      "curiosity": 72,
+      "boldness": 84,
+      "focus": 53,
+      "routine": 58
+    },
+    "image": "art/birds/puffin.webp"
+  },
+  {
+    "id": "emperor-penguin",
+    "name": {
+      "en": "Emperor penguin",
+      "ru": "Императорский пингвин"
+    },
+    "latin": "Aptenodytes forsteri",
+    "habitat": "coast",
+    "description": {
+      "en": "The tallest penguin has pale golden patches on the sides of its neck.\n\nEmperors breed on sea ice around Antarctica and catch food in the Southern Ocean. Their tapered bodies and flipper-like wings are well suited to diving.\n\nA male incubates the egg on his feet while the female leaves to feed. In severe weather males gather into tight groups to share warmth.",
+      "ru": "У самого высокого пингвина по бокам шеи светлые золотистые пятна.\n\nИмператорские пингвины выводят потомство на морском льду вокруг Антарктиды и добывают пищу в Южном океане. Обтекаемое тело и крылья-ласты помогают им нырять.\n\nСамец держит яйцо на лапах, пока самка кормится в море. В сильную непогоду самцы сбиваются в плотные группы, чтобы сохранить тепло."
+    },
+    "traits": {
+      "energy": 34,
+      "social": 98,
+      "curiosity": 42,
+      "boldness": 63,
+      "focus": 70,
+      "routine": 95
+    },
+    "image": "art/birds/emperor-penguin.webp"
+  },
+  {
+    "id": "tern",
+    "name": {
+      "en": "Common tern",
+      "ru": "Речная крачка"
+    },
+    "latin": "Sterna hirundo",
+    "habitat": "coast",
+    "description": {
+      "en": "Its narrow wings and forked tail show clearly in flight over water.\n\nCommon terns use coasts, large lakes and rivers, and often nest in colonies on open ground close to water. A dark cap contrasts with the pale body in breeding adults.\n\nWhile feeding, the tern flies over the water looking down, then drops headfirst toward a small fish. It can hover briefly before committing to the dive.",
+      "ru": "Над водой хорошо видны её узкие крылья и вильчатый хвост.\n\nРечная крачка встречается на побережьях, крупных озёрах и реках и часто гнездится колониями на открытых участках у воды. У взрослой птицы в брачном наряде тёмная шапочка выделяется на светлом теле.\n\nВо время охоты крачка летит над водой и смотрит вниз. Заметив рыбку, она может на мгновение зависнуть, прежде чем броситься за ней головой вперёд."
+    },
+    "traits": {
+      "energy": 94,
+      "social": 70,
+      "curiosity": 69,
+      "boldness": 88,
+      "focus": 39,
+      "routine": 40
+    },
+    "image": "art/birds/tern.webp"
+  },
+  {
+    "id": "cormorant",
+    "name": {
+      "en": "Great cormorant",
+      "ru": "Большой баклан"
+    },
+    "latin": "Phalacrocorax carbo",
+    "habitat": "coast",
+    "description": {
+      "en": "It often rests with its dark wings spread wide.\n\nGreat cormorants fish in coastal water and on inland lakes and rivers. They perch on rocks, trees and posts near their feeding areas.\n\nWhen hunting, a cormorant slips below the surface and pursues fish underwater, kicking with its webbed feet. It often swims with most of its body submerged, leaving the long neck visible.",
+      "ru": "На отдыхе часто широко расправляет тёмные крылья.\n\nБольшие бакланы ловят рыбу в прибрежных водах, на реках и озёрах. Возле кормовых мест они отдыхают на скалах, деревьях и выступающих из воды столбах.\n\nБаклан ныряет и гонится за рыбой под водой, отталкиваясь перепончатыми лапами. На поверхности он держится низко: над водой лучше всего видна длинная шея."
+    },
+    "traits": {
+      "energy": 55,
+      "social": 61,
+      "curiosity": 57,
+      "boldness": 79,
+      "focus": 86,
+      "routine": 55
+    },
+    "image": "art/birds/cormorant.webp"
+  },
+  {
+    "id": "coot",
+    "name": {
+      "en": "Eurasian coot",
+      "ru": "Лысуха"
+    },
+    "latin": "Fulica atra",
+    "habitat": "wetlands",
+    "description": {
+      "en": "The white bill and forehead shield contrast with its dark plumage.\n\nCoots live on lakes, ponds and other sheltered waters with vegetation nearby. Their toes carry wide lobes that help push against the water when swimming.\n\nA coot can dive for aquatic plants and invertebrates. When taking off it often runs over the surface for several strides before becoming airborne.",
+      "ru": "Белый клюв и белая бляшка на лбу выделяются на тёмном оперении.\n\nЛысухи живут на озёрах, прудах и других защищённых водоёмах с зарослями. У пальцев широкие кожистые лопасти, которые помогают отталкиваться от воды.\n\nЛысуха ныряет за водными растениями и беспозвоночными. При взлёте она часто разбегается по воде, прежде чем оторваться от поверхности."
+    },
+    "traits": {
+      "energy": 49,
+      "social": 44,
+      "curiosity": 38,
+      "boldness": 37,
+      "focus": 59,
+      "routine": 92
+    },
+    "image": "art/birds/coot.webp"
+  },
+  {
+    "id": "crane",
+    "name": {
+      "en": "Common crane",
+      "ru": "Серый журавль"
+    },
+    "latin": "Grus grus",
+    "habitat": "wetlands",
+    "description": {
+      "en": "A tall, grey bird with a small red crown and a ringing call.\n\nCommon cranes breed in marshes and bogs and may feed in fields and other open habitats. In flight they hold the long neck straight, with the legs extending behind the tail.\n\nCranes sometimes gather in large flocks at migration stops, where they rest and feed. At the breeding grounds, pairs may leap, bow and spread their wings in a dance.",
+      "ru": "Высокая серая птица с небольшим красным пятном на темени и звонким голосом.\n\nСерые журавли гнездятся на болотах, а кормиться могут на полях и других открытых участках. В полёте их длинная шея вытянута вперёд, а ноги выступают за хвост.\n\nНа остановках во время перелёта журавли иногда собираются крупными стаями для отдыха и кормёжки. На гнездовьях пары могут исполнять танец с прыжками, поклонами и взмахами крыльев."
+    },
+    "traits": {
+      "energy": 55,
+      "social": 82,
+      "curiosity": 63,
+      "boldness": 82,
+      "focus": 77,
+      "routine": 84
+    },
+    "image": "art/birds/crane.webp"
+  }
+]

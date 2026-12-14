@@ -1,0 +1,650 @@
+[
+  {
+    "id": "energy-1",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "I want to get moving as soon as I wake up.",
+      "ru": "Мне хочется начать двигаться сразу после пробуждения."
+    }
+  },
+  {
+    "id": "social-1",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "I feel recharged after a long conversation with friends.",
+      "ru": "Долгий разговор с друзьями придаёт мне сил."
+    }
+  },
+  {
+    "id": "curiosity-1",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "I wonder where an unfamiliar footpath leads.",
+      "ru": "Мне интересно, куда ведёт незнакомая тропинка."
+    }
+  },
+  {
+    "id": "boldness-1",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I would volunteer to go first in a new activity.",
+      "ru": "На новом занятии я легко вызываюсь быть первым."
+    }
+  },
+  {
+    "id": "focus-1",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I can work on a single problem for a long time.",
+      "ru": "Я могу долго заниматься одной задачей."
+    }
+  },
+  {
+    "id": "routine-1",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I look forward to familiar parts of my week.",
+      "ru": "Я с удовольствием жду привычных моментов недели."
+    }
+  },
+  {
+    "id": "energy-2",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "A free afternoon usually turns into an active outing.",
+      "ru": "Свободный день у меня часто превращается в активную прогулку."
+    }
+  },
+  {
+    "id": "social-2",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "At a gathering I like to introduce people to each other.",
+      "ru": "На встречах мне нравится знакомить людей друг с другом."
+    }
+  },
+  {
+    "id": "curiosity-2",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "When a topic catches my attention, I follow it beyond the first answer.",
+      "ru": "Если тема меня заинтересовала, я продолжаю разбираться и после первого ответа."
+    }
+  },
+  {
+    "id": "boldness-2",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I speak up when a group is leaning toward a plan I disagree with.",
+      "ru": "Я высказываюсь, если группа склоняется к плану, с которым я не согласен."
+    }
+  },
+  {
+    "id": "focus-2",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I notice tiny changes in the places I know well.",
+      "ru": "Я замечаю небольшие изменения в местах, которые хорошо знаю."
+    }
+  },
+  {
+    "id": "routine-2",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I like keeping the things I use most in the same place.",
+      "ru": "Мне нравится держать самые нужные вещи на одном и том же месте."
+    }
+  },
+  {
+    "id": "energy-3",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "Long stretches at a desk make me restless.",
+      "ru": "Мне трудно долго усидеть за рабочим столом."
+    }
+  },
+  {
+    "id": "social-3",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "When I discover somewhere nice, I want to go back with company.",
+      "ru": "Открыв приятное место, я хочу вернуться туда с кем-нибудь."
+    }
+  },
+  {
+    "id": "curiosity-3",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "I like to find out how the objects I use every day are made.",
+      "ru": "Мне интересно, как устроены привычные предметы."
+    }
+  },
+  {
+    "id": "boldness-3",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I can make a first move even when the outcome is uncertain.",
+      "ru": "Я могу сделать первый шаг, даже если исход неизвестен."
+    }
+  },
+  {
+    "id": "focus-3",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I enjoy activities that reward a steady hand.",
+      "ru": "Мне нравятся занятия, в которых важна точность движений."
+    }
+  },
+  {
+    "id": "routine-3",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I make a checklist before packing for a trip.",
+      "ru": "Перед поездкой я составляю список вещей."
+    }
+  },
+  {
+    "id": "energy-4",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "I pick the faster-paced task when I have a choice.",
+      "ru": "Если можно выбирать, я берусь за задачу, где выше темп."
+    }
+  },
+  {
+    "id": "social-4",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "I often suggest working together when a task can be done alone.",
+      "ru": "Я часто предлагаю делать дело вместе, даже если с ним справится один человек."
+    }
+  },
+  {
+    "id": "curiosity-4",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "I enjoy trying an ingredient I've never cooked with.",
+      "ru": "Мне нравится готовить с продуктами, которых я пока не пробовал."
+    }
+  },
+  {
+    "id": "boldness-4",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "If I spot a chance to try something new, I act before I talk myself out of it.",
+      "ru": "Если подворачивается шанс попробовать новое, я действую, пока не успел себя отговорить."
+    }
+  },
+  {
+    "id": "focus-4",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I can read for an hour without checking my phone.",
+      "ru": "Я могу читать целый час, не проверяя телефон."
+    }
+  },
+  {
+    "id": "routine-4",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I feel settled when I know what tomorrow will look like.",
+      "ru": "Мне спокойнее, когда я представляю, как пройдёт завтра."
+    }
+  },
+  {
+    "id": "energy-5",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "I come back refreshed after a physically busy day.",
+      "ru": "День, проведённый на ногах, придаёт мне сил."
+    }
+  },
+  {
+    "id": "social-5",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "I find it easy to join a conversation that is already underway.",
+      "ru": "Мне легко подключиться к разговору, который уже начался."
+    }
+  },
+  {
+    "id": "curiosity-5",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "A book outside my usual genres often catches my eye.",
+      "ru": "Моё внимание часто привлекают книги в непривычных жанрах."
+    }
+  },
+  {
+    "id": "boldness-5",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I enjoy performing a skill I've learned in front of other people.",
+      "ru": "Мне нравится показывать другим то, чему я научился."
+    }
+  },
+  {
+    "id": "focus-5",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I like finishing one step before I move on to the next.",
+      "ru": "Мне нравится завершать один шаг, прежде чем переходить к следующему."
+    }
+  },
+  {
+    "id": "routine-5",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I often return to a favourite spot at the same time of day.",
+      "ru": "Я часто возвращаюсь в любимое место в одно и то же время суток."
+    }
+  },
+  {
+    "id": "energy-6",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "When music comes on, I find it hard to sit still.",
+      "ru": "Когда звучит музыка, мне трудно сидеть неподвижно."
+    }
+  },
+  {
+    "id": "social-6",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "A shared meal is one of my favourite ways to spend an evening.",
+      "ru": "Совместный ужин — один из моих любимых способов провести вечер."
+    }
+  },
+  {
+    "id": "curiosity-6",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "In a new area I look for details that are easy to miss.",
+      "ru": "В новых местах я подмечаю детали, мимо которых легко пройти."
+    }
+  },
+  {
+    "id": "boldness-6",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I can start a difficult conversation when it needs to happen.",
+      "ru": "Я могу начать трудный разговор, если он необходим."
+    }
+  },
+  {
+    "id": "focus-6",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I often hear a sound in the background that others have missed.",
+      "ru": "Я часто замечаю звуки, которых другие не услышали."
+    }
+  },
+  {
+    "id": "routine-6",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I enjoy keeping up traditions with the people I care about.",
+      "ru": "Мне нравится сохранять общие традиции с близкими."
+    }
+  },
+  {
+    "id": "energy-7",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "If a plan falls through, I quickly start something else.",
+      "ru": "Если планы срываются, я быстро нахожу себе другое занятие."
+    }
+  },
+  {
+    "id": "social-7",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "I usually share good news as soon as I hear it.",
+      "ru": "Услышав хорошую новость, я обычно сразу с кем-нибудь делюсь."
+    }
+  },
+  {
+    "id": "curiosity-7",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "A strange sound makes me want to find where it came from.",
+      "ru": "Необычный звук вызывает желание выяснить, откуда он доносится."
+    }
+  },
+  {
+    "id": "boldness-7",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I am comfortable picking a direction when nobody else wants to decide.",
+      "ru": "Мне спокойно брать решение на себя, когда остальные сомневаются."
+    }
+  },
+  {
+    "id": "focus-7",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I don't mind going over the same detail several times to get it right.",
+      "ru": "Я могу несколько раз возвращаться к одной детали, чтобы довести её до ума."
+    }
+  },
+  {
+    "id": "routine-7",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I build little rituals around tasks I do regularly.",
+      "ru": "В регулярных делах у меня постепенно появляются свои ритуалы."
+    }
+  },
+  {
+    "id": "energy-8",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "I like having several small things to do in the same afternoon.",
+      "ru": "Мне нравится, когда за один день можно переделать несколько мелких дел."
+    }
+  },
+  {
+    "id": "social-8",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "I like trips where everyone has a part in making the plans.",
+      "ru": "Мне нравятся поездки, в которых каждый участвует в планировании."
+    }
+  },
+  {
+    "id": "curiosity-8",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "I save questions that I'd like to look up later.",
+      "ru": "Я сохраняю вопросы, ответы на которые хочу поискать позже."
+    }
+  },
+  {
+    "id": "boldness-8",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I would send in work for an open competition even without a recommendation.",
+      "ru": "Я могу подать работу на открытый конкурс без чьей-либо рекомендации."
+    }
+  },
+  {
+    "id": "focus-8",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I like looking closely at a picture before reading its caption.",
+      "ru": "Я люблю внимательно рассмотреть изображение, прежде чем читать подпись."
+    }
+  },
+  {
+    "id": "routine-8",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "Before rearranging something that works, I ask what we would gain.",
+      "ru": "Прежде чем менять работающий порядок, я спрашиваю себя, что это даст."
+    }
+  },
+  {
+    "id": "energy-9",
+    "trait": "energy",
+    "reverse": false,
+    "prompt": {
+      "en": "I would take the stairs just to fit in a little movement.",
+      "ru": "Я могу выбрать лестницу просто ради того, чтобы размяться."
+    }
+  },
+  {
+    "id": "social-9",
+    "trait": "social",
+    "reverse": false,
+    "prompt": {
+      "en": "I enjoy meeting the friends of my friends.",
+      "ru": "Мне нравится знакомиться с друзьями моих друзей."
+    }
+  },
+  {
+    "id": "curiosity-9",
+    "trait": "curiosity",
+    "reverse": false,
+    "prompt": {
+      "en": "I enjoy learning a little about a hobby even if I never take it up.",
+      "ru": "Мне интересно узнавать об увлечениях, которыми я вряд ли займусь."
+    }
+  },
+  {
+    "id": "boldness-9",
+    "trait": "boldness",
+    "reverse": false,
+    "prompt": {
+      "en": "I enjoy challenges that feel just beyond my current ability.",
+      "ru": "Мне нравятся задачи, которые немного превышают мои нынешние возможности."
+    }
+  },
+  {
+    "id": "focus-9",
+    "trait": "focus",
+    "reverse": false,
+    "prompt": {
+      "en": "I stay with an activity even after the initial excitement fades.",
+      "ru": "Я продолжаю заниматься делом, даже когда первый азарт проходит."
+    }
+  },
+  {
+    "id": "routine-9",
+    "trait": "routine",
+    "reverse": false,
+    "prompt": {
+      "en": "I am happier when appointments have predictable times.",
+      "ru": "Мне удобнее, когда встречи проходят в предсказуемое время."
+    }
+  },
+  {
+    "id": "energy-10",
+    "trait": "energy",
+    "reverse": true,
+    "prompt": {
+      "en": "I prefer a quiet evening to one full of activities.",
+      "ru": "Мне больше нравится тихий вечер, чем вечер, полный занятий."
+    }
+  },
+  {
+    "id": "social-10",
+    "trait": "social",
+    "reverse": true,
+    "prompt": {
+      "en": "I look forward to having a whole day to myself.",
+      "ru": "Я с удовольствием жду дня, который смогу провести в одиночестве."
+    }
+  },
+  {
+    "id": "curiosity-10",
+    "trait": "curiosity",
+    "reverse": true,
+    "prompt": {
+      "en": "I rarely read more about a topic once I know enough to get by.",
+      "ru": "Я редко читаю о теме дальше, если уже знаю всё, что нужно."
+    }
+  },
+  {
+    "id": "boldness-10",
+    "trait": "boldness",
+    "reverse": true,
+    "prompt": {
+      "en": "I prefer watching others try an unfamiliar activity before I join.",
+      "ru": "Перед тем как взяться за новое занятие, я предпочитаю посмотреть на других."
+    }
+  },
+  {
+    "id": "focus-10",
+    "trait": "focus",
+    "reverse": true,
+    "prompt": {
+      "en": "With a spare hour, I often jump from task to task.",
+      "ru": "Когда выдаётся свободный час, я часто перескакиваю с одного дела на другое."
+    }
+  },
+  {
+    "id": "routine-10",
+    "trait": "routine",
+    "reverse": true,
+    "prompt": {
+      "en": "Last-minute changes often make a day more interesting for me.",
+      "ru": "Перемены в последний момент часто делают мой день интереснее."
+    }
+  },
+  {
+    "id": "energy-11",
+    "trait": "energy",
+    "reverse": true,
+    "prompt": {
+      "en": "I take my time getting into the rhythm of a new day.",
+      "ru": "Мне нужно время, чтобы войти в ритм нового дня."
+    }
+  },
+  {
+    "id": "social-11",
+    "trait": "social",
+    "reverse": true,
+    "prompt": {
+      "en": "I'd rather go to a museum alone than with a group.",
+      "ru": "Я предпочитаю ходить в музей в одиночку."
+    }
+  },
+  {
+    "id": "curiosity-11",
+    "trait": "curiosity",
+    "reverse": true,
+    "prompt": {
+      "en": "I usually skip exhibitions on subjects I don't know.",
+      "ru": "Я обычно пропускаю выставки на незнакомые темы."
+    }
+  },
+  {
+    "id": "boldness-11",
+    "trait": "boldness",
+    "reverse": true,
+    "prompt": {
+      "en": "I tend to keep ideas to myself until I know how they will be received.",
+      "ru": "Я держу идеи при себе, пока не пойму, как их воспримут."
+    }
+  },
+  {
+    "id": "focus-11",
+    "trait": "focus",
+    "reverse": true,
+    "prompt": {
+      "en": "When I need to concentrate, small interruptions easily throw me off.",
+      "ru": "Когда мне нужно сосредоточиться, мелкие отвлечения легко сбивают меня."
+    }
+  },
+  {
+    "id": "routine-11",
+    "trait": "routine",
+    "reverse": true,
+    "prompt": {
+      "en": "On holiday I prefer making plans on the spot.",
+      "ru": "В отпуске я предпочитаю строить планы на месте."
+    }
+  },
+  {
+    "id": "energy-12",
+    "trait": "energy",
+    "reverse": true,
+    "prompt": {
+      "en": "After a busy morning, I would rather spend the afternoon resting.",
+      "ru": "После насыщенного утра мне хочется посвятить остаток дня отдыху."
+    }
+  },
+  {
+    "id": "social-12",
+    "trait": "social",
+    "reverse": true,
+    "prompt": {
+      "en": "After a group activity I usually want some time by myself.",
+      "ru": "После общения в компании мне обычно хочется побыть наедине с собой."
+    }
+  },
+  {
+    "id": "curiosity-12",
+    "trait": "curiosity",
+    "reverse": true,
+    "prompt": {
+      "en": "I stick to familiar genres when I choose what to watch.",
+      "ru": "Когда выбираю, что посмотреть, держусь знакомых жанров."
+    }
+  },
+  {
+    "id": "boldness-12",
+    "trait": "boldness",
+    "reverse": true,
+    "prompt": {
+      "en": "I wait for a clearer picture before I commit to an uncertain plan.",
+      "ru": "Я жду большей ясности, прежде чем согласиться на неопределённый план."
+    }
+  },
+  {
+    "id": "focus-12",
+    "trait": "focus",
+    "reverse": true,
+    "prompt": {
+      "en": "I get impatient when a task depends on careful repetition.",
+      "ru": "Я теряю терпение, когда дело требует кропотливых повторений."
+    }
+  },
+  {
+    "id": "routine-12",
+    "trait": "routine",
+    "reverse": true,
+    "prompt": {
+      "en": "I deliberately vary how I do familiar tasks just for a change.",
+      "ru": "Ради разнообразия я нарочно меняю подход к привычным делам."
+    }
+  }
+]

@@ -1,13 +1,59 @@
+@font-face {
+  font-family: Pixel;
+  src: url('../public/fonts/pixel.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: Pixelify;
+  src: url('../public/fonts/pixelify.ttf') format('truetype');
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Golos;
+  src: url('../public/fonts/golos.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --site-header-height: 73px;
+  --bg: #171d17;
+  --deep: #111710;
+  --panel: #202820;
+  --line: #394437;
+  --cream: #f0e5c7;
+  --muted: #b6bca7;
+  --gold: #efbe71;
+  --teal: #90bdb3;
+  --clay: #eea381;
+  --pixel: Pixel, monospace;
+  --ui: Pixelify, monospace;
+  --body: Golos, system-ui, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  color: var(--cream);
+  background: var(--bg);
+  font-family: var(--body);
+  background-image: radial-gradient(ellipse at 68% 0, #263022 0, transparent 56%), radial-gradient(#a6ad8e19 0.65px, transparent 0.65px);
+  background-size: auto, 5px 5px;
 }
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+img { max-width: 100%; }
+:focus-visible { outline: 2px solid #f3cb82; outline-offset: 4px; }
+::selection { color: #141a13; background: var(--gold); }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
