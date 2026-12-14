@@ -23,11 +23,6 @@ npm run dev
 
 Сайт откроется на [localhost:3000](http://localhost:3000). Команда `npm run build` создаёт статическую сборку в `build/`. Команда `npm run check:data` проверяет диапазоны записей, оба языка, характеристики и наличие портретов.
 
-## Локальный редактор базы
-
-```bash
-npm run editor
-```
 
 Откройте [127.0.0.1:4174](http://127.0.0.1:4174/). Редактор слушает только локальный адрес. Он хранится в `scripts/` и запускается отдельно от сайта.
 
@@ -36,22 +31,8 @@ npm run editor
 - В режиме **Полный JSON** можно править файл целиком. В обоих режимах изменения записывает кнопка **Сохранить файл**.
 - Перед сохранением редактор проверяет оба языка, уникальность ID, диапазоны базы и наличие портретов. Новый загруженный портрет записывается в `public/art/birds/`, а ссылка на него применяется при сохранении базы.
 
-## GitHub Pages
-
-Запустите `gh-push.bat` на Windows и укажите владельца и имя существующего GitHub-репозитория, в который у вас есть доступ на запись. BAT проверит данные, соберёт проект и отправит папку `build/` в ветку `gh-pages`. При первой публикации в **Settings → Pages** выберите **Deploy from a branch**, ветку **gh-pages** и папку **/(root)**.
-
-`gh-push.bat --build-only` проверяет и собирает проект локально.
-
-## English
-
-The reserve map connects a searchable atlas of 36 bird species, a personality quiz with 72 questions, and a field journal. The quiz scores six traits and compares the profile to the birds’ game profiles. Progress, language, and results are stored in the browser. Shared results open by URL.
-
-Use `npm ci` and `npm run dev` to run the site. Start the development-only database editor with `npm run editor` at [127.0.0.1:4174](http://127.0.0.1:4174/). For GitHub Pages, run `gh-push.bat` and select the `gh-pages` branch in the repository’s Pages settings.
-
 ## Иллюстрации и шрифты / Art and fonts
 
-Изометрические карты и птицы созданы для проекта в пиксельной стилистике. Карта имеет отдельную вертикальную композицию для телефонов. Для интерфейса используются Press Start 2P и Pixelify Sans, для основного текста — Golos Text. Лицензии шрифтов находятся в [public/fonts](public/fonts).
-
-Для полевых заметок использованы справочники [BTO BirdFacts](https://www.bto.org/learn/about-birds/birdfacts), [RSPB](https://www.rspb.org.uk/birds-and-wildlife), [Cornell Lab of Ornithology](https://www.allaboutbirds.org/guide/atlantic_puffin/id), [BirdLife International](https://datazone.birdlife.org/species/factsheet/eurasian-eagle-owl-bubo-bubo), [EAZA](https://eazawebsite-prod.s3.nl-ams.scw.cloud/uploads/SPECIES_FACT_SHEET_Phoenicopterus_roseus_March_2026_0949402d08.pdf) и [Australian Antarctic Program](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/).
+Изометрические карты и птицы созданы для проекта в пиксельной стилистике. Карта имеет отдельную вертикальную композицию для телефонов.
 
 Карта, крупные планы и набор птиц сгенерированы встроенным ImageGen. Для карты задан изометрический лесной заповедник в духе 16-битного пиксель-арта с бирюзовой рекой и настилами между тремя постройками. Для мобильного кадра те же места выстроены по вертикали. Фоны подстраниц показывают каждую постройку крупным планом, а портреты получены из листа 6 × 6, где для каждого вида заданы отдельные силуэт и оперение.
